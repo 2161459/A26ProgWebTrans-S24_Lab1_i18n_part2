@@ -22,8 +22,11 @@ namespace ZombieParty.Controllers
             return View();
         }
 
+        //Traduire Privacy et on le transmet à la vue avec ViewBag.
         public IActionResult Privacy()
         {
+            ViewBag.Title = _localizer["PrivacyTitle"];
+
             return View();
         }
 

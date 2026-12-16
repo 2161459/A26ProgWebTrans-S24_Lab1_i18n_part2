@@ -43,7 +43,7 @@
                             <a asp-action="Edit"asp-route-id="@item.Id"class="btn btn-primary">@Locals["Edit"] </a>
 
                             @* Bouton Delete Translate *@
-                            <a asp-action="Delete"class="btn btn-danger">@Locals["Delete"]</a>
+                            <a asp-controller="ZombieType"asp-action="Delete"asp-route-id="@item.Id"class="btn btn-danger"><i class="fas fa-trash"></i> @Locals["Delete"]</a>
                         </div>
                     </td>
                 </tr>

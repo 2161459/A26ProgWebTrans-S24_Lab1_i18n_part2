@@ -5,3 +5,8 @@
 @addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
 @addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers.Localization
 @using Microsoft.AspNetCore.Mvc.Localization
+
+@* IViewLocalizer permet de récupérer les traductions associées à une vue.
+En l'injectant dans _ViewImports.cshtml, tu peux utiliser @Locals dans toutes les vues concernées sans devoir répéter l'injection dans chaque fichier. *@
+@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Locals

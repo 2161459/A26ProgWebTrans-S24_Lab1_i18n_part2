@@ -17,12 +17,15 @@ namespace ZombieParty.Controllers
             _localizer = localizer;
         }
 
+        //Traduire Privacy et on le transmet à la vue AVEC VIEWDATA.
         public IActionResult Index()
         {
+            ViewData["Title"] = _localizer["HomeIndexTitle"];
+
             return View();
         }
 
-        //Traduire Privacy et on le transmet à la vue avec ViewBag.
+        //Traduire Privacy et on le transmet à la vue AVEC VIEWBAG.
         public IActionResult Privacy()
         {
             ViewBag.Title = _localizer["PrivacyTitle"];
